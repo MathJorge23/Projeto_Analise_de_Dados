@@ -1,0 +1,501 @@
+id_venda,data,cliente,cidade,produto,categoria,quantidade,preco_unitario,valor_total,forma_pagamento
+1,2024-03-22,Gabriel Alves,Belo Horizonte,Mouse,Periféricos,4,2229.15,8916.6,Cartão de Crédito
+2,2023-10-22,Bruno Costa,Porto Alegre,Teclado,Periféricos,4,1447.21,5788.84,Cartão de Crédito
+3,2024-10-26,Eduardo Santos,Belo Horizonte,Notebook,Informática,4,380.21,1520.84,Pix
+4,2024-07-25,Bruno Costa,Salvador,Mouse,Periféricos,1,2607.09,2607.09,Pix
+5,2023-09-02,Bruno Costa,São Paulo,Monitor,Informática,5,3083.12,15415.6,Pix
+6,2024-05-14,Juliana Gomes,Curitiba,Teclado,Periféricos,2,681.55,1363.1,Boleto
+7,2023-01-01,Helena Martins,Curitiba,Notebook,Informática,4,3978.22,15912.88,Cartão de Crédito
+8,2024-05-04,Gabriel Alves,Salvador,Notebook,Informática,4,4166.57,16666.28,Boleto
+9,2024-08-13,Ana Silva,São Paulo,Mouse,Periféricos,4,1194.67,4778.68,Boleto
+10,2023-11-05,Eduardo Santos,Belo Horizonte,Cadeira Gamer,Móveis,4,201.13,804.52,Cartão de Crédito
+11,2023-03-31,Helena Martins,Belo Horizonte,Webcam,Periféricos,1,4099.03,4099.03,Cartão de Débito
+12,2023-07-10,Carlos Souza,Salvador,Teclado,Periféricos,1,1593.42,1593.42,Pix
+13,2023-05-23,Bruno Costa,São Paulo,HD Externo,Armazenamento,5,1712.7,8563.5,Cartão de Débito
+14,2024-09-18,Helena Martins,Belo Horizonte,Notebook,Informática,3,4640.69,13922.07,Cartão de Crédito
+15,2023-07-05,Daniela Lima,Belo Horizonte,Notebook,Informática,3,301.02,903.06,Boleto
+16,2024-11-23,Ana Silva,Curitiba,Monitor,Informática,3,244.39,733.17,Boleto
+17,2024-08-10,Bruno Costa,São Paulo,Monitor,Informática,1,1463.27,1463.27,Pix
+18,2024-03-26,Carlos Souza,Porto Alegre,Teclado,Periféricos,3,4264.39,12793.17,Cartão de Débito
+19,2023-08-26,Fernanda Rocha,Curitiba,HD Externo,Armazenamento,3,3219.47,9658.41,Boleto
+20,2024-12-25,Helena Martins,Salvador,HD Externo,Armazenamento,4,4584.8,18339.2,Boleto
+21,2024-05-29,Juliana Gomes,Belo Horizonte,Webcam,Periféricos,5,681.54,3407.7,Cartão de Crédito
+22,2023-07-20,Daniela Lima,São Paulo,HD Externo,Armazenamento,1,1080.65,1080.65,Cartão de Crédito
+23,2023-12-25,Fernanda Rocha,Salvador,Monitor,Informática,3,4104.62,12313.86,Boleto
+24,2023-05-13,Ana Silva,São Paulo,Webcam,Periféricos,5,500.98,2504.9,Boleto
+25,2024-08-09,Fernanda Rocha,Curitiba,Webcam,Periféricos,5,533.55,2667.75,Cartão de Débito
+26,2023-01-29,Gabriel Alves,São Paulo,Notebook,Informática,4,2571.52,10286.08,Cartão de Débito
+27,2024-11-13,Gabriel Alves,Rio de Janeiro,Teclado,Periféricos,3,1660.45,4981.35,Cartão de Crédito
+28,2023-02-25,Eduardo Santos,Salvador,Webcam,Periféricos,2,4726.35,9452.7,Cartão de Débito
+29,2023-09-08,Igor Ribeiro,Rio de Janeiro,Webcam,Periféricos,4,1344.18,5376.72,Boleto
+30,2024-02-25,Bruno Costa,Porto Alegre,Headset,Áudio,1,3768.06,3768.06,Pix
+31,2023-02-10,Carlos Souza,São Paulo,Cadeira Gamer,Móveis,5,3255.76,16278.8,Cartão de Débito
+32,2024-12-19,Juliana Gomes,Curitiba,Teclado,Periféricos,1,4376.92,4376.92,Cartão de Crédito
+33,2024-06-22,Carlos Souza,Rio de Janeiro,Webcam,Periféricos,5,1626.91,8134.55,Cartão de Débito
+34,2023-01-21,Carlos Souza,Salvador,Headset,Áudio,4,2360.03,9440.12,Boleto
+35,2024-09-07,Eduardo Santos,Salvador,HD Externo,Armazenamento,1,2708.14,2708.14,Cartão de Débito
+36,2024-09-19,Juliana Gomes,Belo Horizonte,Teclado,Periféricos,1,4843.98,4843.98,Cartão de Débito
+37,2024-12-29,Gabriel Alves,Rio de Janeiro,Notebook,Informática,4,2671.13,10684.52,Cartão de Débito
+38,2023-03-22,Fernanda Rocha,Salvador,Monitor,Informática,1,2386.46,2386.46,Pix
+39,2024-10-26,Juliana Gomes,Rio de Janeiro,Notebook,Informática,2,1320.83,2641.66,Cartão de Crédito
+40,2023-07-01,Gabriel Alves,Rio de Janeiro,Teclado,Periféricos,5,2337.59,11687.95,Cartão de Crédito
+41,2023-12-13,Helena Martins,Salvador,Mouse,Periféricos,2,1771.73,3543.46,Cartão de Débito
+42,2023-05-24,Eduardo Santos,Salvador,Monitor,Informática,1,1835.76,1835.76,Cartão de Débito
+43,2024-06-23,Igor Ribeiro,Curitiba,Teclado,Periféricos,4,2560.84,10243.36,Cartão de Crédito
+44,2023-10-04,Carlos Souza,Curitiba,Cadeira Gamer,Móveis,2,1521.51,3043.02,Boleto
+45,2024-01-08,Bruno Costa,Curitiba,Monitor,Informática,3,186.35,559.05,Boleto
+46,2023-11-11,Bruno Costa,Salvador,Teclado,Periféricos,5,4244.77,21223.85,Cartão de Crédito
+47,2024-02-23,Daniela Lima,Salvador,Mouse,Periféricos,5,2148.9,10744.5,Cartão de Débito
+48,2023-04-04,Eduardo Santos,Salvador,Headset,Áudio,2,4284.48,8568.96,Cartão de Crédito
+49,2023-07-28,Carlos Souza,Belo Horizonte,Cadeira Gamer,Móveis,1,1407.36,1407.36,Pix
+50,2023-05-11,Helena Martins,São Paulo,Teclado,Periféricos,1,3371.43,3371.43,Boleto
+51,2024-08-08,Juliana Gomes,Salvador,Webcam,Periféricos,3,4788.01,14364.03,Boleto
+52,2024-03-02,Eduardo Santos,São Paulo,Mouse,Periféricos,3,4255.11,12765.33,Pix
+53,2024-01-14,Gabriel Alves,São Paulo,Webcam,Periféricos,1,4624.21,4624.21,Cartão de Crédito
+54,2023-08-28,Helena Martins,São Paulo,Monitor,Informática,1,4081.01,4081.01,Cartão de Débito
+55,2023-08-26,Fernanda Rocha,Belo Horizonte,Teclado,Periféricos,2,3316.88,6633.76,Cartão de Crédito
+56,2023-07-19,Fernanda Rocha,Salvador,HD Externo,Armazenamento,4,1086.27,4345.08,Cartão de Crédito
+57,2023-05-05,Daniela Lima,Belo Horizonte,Cadeira Gamer,Móveis,1,1891.99,1891.99,Cartão de Crédito
+58,2023-12-28,Helena Martins,Belo Horizonte,Webcam,Periféricos,2,3401.3,6802.6,Boleto
+59,2023-06-05,Juliana Gomes,Belo Horizonte,Cadeira Gamer,Móveis,2,4648.31,9296.62,Cartão de Débito
+60,2023-09-14,Fernanda Rocha,Porto Alegre,Teclado,Periféricos,4,143.03,572.12,Pix
+61,2023-12-25,Eduardo Santos,Salvador,Mouse,Periféricos,2,1662.73,3325.46,Pix
+62,2024-09-01,Carlos Souza,Porto Alegre,Teclado,Periféricos,4,1113.26,4453.04,Boleto
+63,2024-01-30,Carlos Souza,Rio de Janeiro,Teclado,Periféricos,5,3603.3,18016.5,Pix
+64,2024-01-22,Eduardo Santos,São Paulo,Teclado,Periféricos,4,4572.8,18291.2,Cartão de Crédito
+65,2024-10-14,Fernanda Rocha,Rio de Janeiro,Mouse,Periféricos,1,1810.67,1810.67,Cartão de Crédito
+66,2023-03-26,Eduardo Santos,Curitiba,Notebook,Informática,1,3639.45,3639.45,Cartão de Débito
+67,2023-10-10,Ana Silva,Rio de Janeiro,Monitor,Informática,5,2199.81,10999.05,Pix
+68,2024-04-01,Igor Ribeiro,Curitiba,Monitor,Informática,3,2510.18,7530.54,Boleto
+69,2023-06-19,Carlos Souza,São Paulo,Teclado,Periféricos,2,2045.09,4090.18,Cartão de Crédito
+70,2024-11-11,Ana Silva,Curitiba,Teclado,Periféricos,1,4721.01,4721.01,Cartão de Crédito
+71,2023-02-01,Ana Silva,Salvador,Cadeira Gamer,Móveis,3,4297.02,12891.06,Boleto
+72,2024-02-14,Helena Martins,Salvador,Cadeira Gamer,Móveis,2,4670.35,9340.7,Cartão de Crédito
+73,2023-07-27,Bruno Costa,Belo Horizonte,Notebook,Informática,2,4926.89,9853.78,Boleto
+74,2023-07-10,Fernanda Rocha,Salvador,Headset,Áudio,5,3966.53,19832.65,Cartão de Crédito
+75,2024-04-17,Igor Ribeiro,Curitiba,Mouse,Periféricos,3,2445.55,7336.65,Cartão de Débito
+76,2023-12-14,Helena Martins,Belo Horizonte,Headset,Áudio,4,3473.64,13894.56,Cartão de Débito
+77,2024-10-30,Eduardo Santos,Belo Horizonte,Headset,Áudio,1,3181.33,3181.33,Boleto
+78,2023-09-22,Ana Silva,Porto Alegre,Notebook,Informática,3,534.94,1604.82,Cartão de Crédito
+79,2023-06-18,Bruno Costa,Rio de Janeiro,Notebook,Informática,5,1359.45,6797.25,Boleto
+80,2023-01-31,Igor Ribeiro,São Paulo,Teclado,Periféricos,3,865.64,2596.92,Pix
+81,2024-06-19,Carlos Souza,Rio de Janeiro,Cadeira Gamer,Móveis,3,3547.14,10641.42,Cartão de Crédito
+82,2023-06-02,Carlos Souza,Salvador,Headset,Áudio,2,3202.69,6405.38,Cartão de Débito
+83,2024-10-03,Igor Ribeiro,São Paulo,Teclado,Periféricos,2,2821.8,5643.6,Pix
+84,2024-05-10,Juliana Gomes,Rio de Janeiro,Headset,Áudio,5,2797.97,13989.85,Boleto
+85,2024-03-03,Fernanda Rocha,Belo Horizonte,Cadeira Gamer,Móveis,2,4970.24,9940.48,Boleto
+86,2024-12-10,Gabriel Alves,Porto Alegre,Cadeira Gamer,Móveis,1,2799.37,2799.37,Boleto
+87,2024-12-17,Juliana Gomes,Porto Alegre,Notebook,Informática,4,4060.56,16242.24,Boleto
+88,2023-02-26,Carlos Souza,Salvador,Monitor,Informática,5,347.63,1738.15,Cartão de Crédito
+89,2023-10-14,Daniela Lima,Rio de Janeiro,Webcam,Periféricos,3,218.2,654.6,Boleto
+90,2024-09-23,Igor Ribeiro,São Paulo,Cadeira Gamer,Móveis,4,4058.15,16232.6,Cartão de Débito
+91,2023-03-22,Eduardo Santos,Belo Horizonte,Headset,Áudio,5,4331.83,21659.15,Cartão de Débito
+92,2024-08-31,Gabriel Alves,Porto Alegre,Mouse,Periféricos,5,3906.56,19532.8,Boleto
+93,2024-11-05,Gabriel Alves,Salvador,Mouse,Periféricos,3,1298.24,3894.72,Cartão de Crédito
+94,2024-07-11,Bruno Costa,Belo Horizonte,Notebook,Informática,4,1517.0,6068.0,Boleto
+95,2024-02-28,Helena Martins,Porto Alegre,Webcam,Periféricos,1,3745.92,3745.92,Boleto
+96,2024-07-07,Bruno Costa,São Paulo,Headset,Áudio,3,528.83,1586.49,Cartão de Débito
+97,2024-03-31,Ana Silva,Curitiba,HD Externo,Armazenamento,4,1515.06,6060.24,Cartão de Débito
+98,2024-06-02,Gabriel Alves,Salvador,Webcam,Periféricos,4,1734.65,6938.6,Cartão de Crédito
+99,2024-03-27,Fernanda Rocha,São Paulo,Cadeira Gamer,Móveis,4,3149.27,12597.08,Boleto
+100,2024-06-25,Eduardo Santos,Porto Alegre,Cadeira Gamer,Móveis,4,2904.96,11619.84,Cartão de Débito
+101,2024-08-15,Eduardo Santos,Belo Horizonte,Headset,Áudio,2,2053.48,4106.96,Cartão de Débito
+102,2023-02-25,Juliana Gomes,São Paulo,HD Externo,Armazenamento,2,4723.65,9447.3,Cartão de Débito
+103,2023-02-11,Juliana Gomes,Curitiba,Webcam,Periféricos,3,1947.65,5842.95,Pix
+104,2023-09-10,Eduardo Santos,São Paulo,Monitor,Informática,3,2935.07,8805.21,Cartão de Crédito
+105,2023-05-28,Igor Ribeiro,Belo Horizonte,Notebook,Informática,1,1686.08,1686.08,Cartão de Crédito
+106,2023-11-12,Helena Martins,Belo Horizonte,Monitor,Informática,2,3239.08,6478.16,Boleto
+107,2024-12-03,Juliana Gomes,Rio de Janeiro,Notebook,Informática,4,1476.83,5907.32,Cartão de Débito
+108,2024-08-18,Eduardo Santos,São Paulo,Cadeira Gamer,Móveis,5,3332.24,16661.2,Boleto
+109,2023-04-20,Igor Ribeiro,Rio de Janeiro,Headset,Áudio,5,4557.31,22786.55,Cartão de Débito
+110,2024-11-19,Fernanda Rocha,Curitiba,Headset,Áudio,4,4805.97,19223.88,Cartão de Crédito
+111,2023-08-22,Fernanda Rocha,Porto Alegre,Cadeira Gamer,Móveis,1,2811.52,2811.52,Cartão de Crédito
+112,2023-01-27,Igor Ribeiro,São Paulo,Monitor,Informática,3,3659.0,10977.0,Boleto
+113,2023-01-04,Igor Ribeiro,Salvador,Cadeira Gamer,Móveis,1,4057.95,4057.95,Boleto
+114,2023-01-28,Gabriel Alves,Salvador,HD Externo,Armazenamento,4,388.74,1554.96,Pix
+115,2023-09-07,Daniela Lima,Salvador,Headset,Áudio,4,2236.41,8945.64,Boleto
+116,2024-04-18,Igor Ribeiro,Belo Horizonte,Cadeira Gamer,Móveis,5,1674.92,8374.6,Cartão de Débito
+117,2024-07-19,Eduardo Santos,Curitiba,Cadeira Gamer,Móveis,2,217.21,434.42,Boleto
+118,2024-09-03,Ana Silva,Belo Horizonte,Webcam,Periféricos,3,3106.13,9318.39,Boleto
+119,2024-03-15,Daniela Lima,São Paulo,Mouse,Periféricos,2,730.49,1460.98,Boleto
+120,2023-03-02,Gabriel Alves,Porto Alegre,Notebook,Informática,4,4608.58,18434.32,Cartão de Débito
+121,2023-03-30,Helena Martins,Belo Horizonte,Teclado,Periféricos,4,1134.03,4536.12,Cartão de Débito
+122,2023-11-18,Gabriel Alves,Curitiba,Mouse,Periféricos,5,2873.86,14369.3,Cartão de Débito
+123,2023-07-27,Fernanda Rocha,Porto Alegre,Cadeira Gamer,Móveis,2,3471.06,6942.12,Boleto
+124,2023-01-23,Bruno Costa,Porto Alegre,Notebook,Informática,5,3270.1,16350.5,Boleto
+125,2024-12-16,Eduardo Santos,Porto Alegre,Teclado,Periféricos,4,4152.77,16611.08,Pix
+126,2023-02-28,Eduardo Santos,Rio de Janeiro,Monitor,Informática,4,3869.89,15479.56,Cartão de Crédito
+127,2023-04-04,Juliana Gomes,Belo Horizonte,Webcam,Periféricos,3,927.43,2782.29,Pix
+128,2023-08-18,Ana Silva,Curitiba,Headset,Áudio,3,976.01,2928.03,Boleto
+129,2023-08-18,Bruno Costa,Belo Horizonte,Headset,Áudio,2,4568.66,9137.32,Cartão de Crédito
+130,2023-11-23,Daniela Lima,Porto Alegre,Teclado,Periféricos,5,837.68,4188.4,Cartão de Débito
+131,2023-03-02,Helena Martins,São Paulo,HD Externo,Armazenamento,1,1987.64,1987.64,Boleto
+132,2024-12-09,Daniela Lima,Salvador,Headset,Áudio,1,1741.41,1741.41,Cartão de Crédito
+133,2023-12-15,Fernanda Rocha,Curitiba,Headset,Áudio,4,88.03,352.12,Pix
+134,2024-02-02,Juliana Gomes,Rio de Janeiro,HD Externo,Armazenamento,2,3772.7,7545.4,Cartão de Débito
+135,2023-07-02,Eduardo Santos,Curitiba,HD Externo,Armazenamento,1,4821.83,4821.83,Cartão de Débito
+136,2024-06-03,Bruno Costa,Rio de Janeiro,Monitor,Informática,4,745.78,2983.12,Cartão de Crédito
+137,2024-12-30,Carlos Souza,Salvador,Mouse,Periféricos,5,3287.59,16437.95,Cartão de Crédito
+138,2023-12-20,Helena Martins,Belo Horizonte,Cadeira Gamer,Móveis,1,3309.15,3309.15,Boleto
+139,2023-02-19,Fernanda Rocha,Curitiba,Notebook,Informática,2,2498.66,4997.32,Cartão de Crédito
+140,2024-11-13,Helena Martins,Porto Alegre,Notebook,Informática,5,3777.47,18887.35,Cartão de Crédito
+141,2023-09-08,Ana Silva,São Paulo,Webcam,Periféricos,1,2086.23,2086.23,Boleto
+142,2023-04-27,Daniela Lima,Porto Alegre,Webcam,Periféricos,1,3043.19,3043.19,Boleto
+143,2023-08-28,Eduardo Santos,Porto Alegre,Monitor,Informática,4,1582.78,6331.12,Cartão de Débito
+144,2023-04-29,Carlos Souza,São Paulo,Headset,Áudio,2,4295.98,8591.96,Pix
+145,2024-04-24,Ana Silva,Belo Horizonte,Mouse,Periféricos,4,1994.24,7976.96,Boleto
+146,2023-10-28,Helena Martins,Salvador,Teclado,Periféricos,4,2681.92,10727.68,Boleto
+147,2024-01-14,Igor Ribeiro,Porto Alegre,Headset,Áudio,3,1549.0,4647.0,Cartão de Débito
+148,2024-11-01,Bruno Costa,Curitiba,HD Externo,Armazenamento,1,4071.75,4071.75,Boleto
+149,2024-02-17,Bruno Costa,Salvador,Monitor,Informática,5,3195.98,15979.9,Pix
+150,2024-01-17,Daniela Lima,Rio de Janeiro,Teclado,Periféricos,3,3626.04,10878.12,Boleto
+151,2023-01-15,Ana Silva,Belo Horizonte,Webcam,Periféricos,2,4702.67,9405.34,Cartão de Débito
+152,2023-07-11,Bruno Costa,São Paulo,Cadeira Gamer,Móveis,2,4958.56,9917.12,Cartão de Débito
+153,2024-10-09,Igor Ribeiro,Curitiba,Webcam,Periféricos,5,4924.18,24620.9,Cartão de Débito
+154,2023-12-24,Igor Ribeiro,Rio de Janeiro,Headset,Áudio,5,488.36,2441.8,Boleto
+155,2024-03-20,Bruno Costa,Curitiba,Notebook,Informática,3,2952.84,8858.52,Cartão de Crédito
+156,2024-05-13,Fernanda Rocha,Belo Horizonte,Teclado,Periféricos,4,665.44,2661.76,Pix
+157,2024-01-14,Gabriel Alves,Porto Alegre,Notebook,Informática,3,4297.56,12892.68,Cartão de Crédito
+158,2023-11-10,Daniela Lima,São Paulo,Cadeira Gamer,Móveis,5,3176.55,15882.75,Cartão de Débito
+159,2023-05-06,Gabriel Alves,Salvador,Teclado,Periféricos,3,4113.32,12339.96,Cartão de Crédito
+160,2024-04-23,Juliana Gomes,Curitiba,HD Externo,Armazenamento,2,4247.01,8494.02,Cartão de Débito
+161,2024-04-01,Ana Silva,Belo Horizonte,Teclado,Periféricos,2,2888.73,5777.46,Cartão de Débito
+162,2024-08-03,Igor Ribeiro,Salvador,Monitor,Informática,1,4711.76,4711.76,Cartão de Crédito
+163,2024-06-26,Helena Martins,Porto Alegre,Webcam,Periféricos,1,3019.81,3019.81,Cartão de Crédito
+164,2023-12-25,Igor Ribeiro,Salvador,Mouse,Periféricos,4,3083.28,12333.12,Cartão de Débito
+165,2024-09-01,Gabriel Alves,Salvador,Webcam,Periféricos,2,177.69,355.38,Pix
+166,2023-06-29,Igor Ribeiro,Rio de Janeiro,HD Externo,Armazenamento,3,4804.02,14412.06,Boleto
+167,2023-05-18,Juliana Gomes,Belo Horizonte,Headset,Áudio,2,3644.46,7288.92,Cartão de Crédito
+168,2024-09-21,Bruno Costa,Belo Horizonte,Webcam,Periféricos,5,1345.07,6725.35,Cartão de Crédito
+169,2023-03-12,Helena Martins,Rio de Janeiro,Monitor,Informática,5,359.44,1797.2,Pix
+170,2024-08-20,Juliana Gomes,Curitiba,Headset,Áudio,5,159.67,798.35,Pix
+171,2023-09-03,Daniela Lima,Rio de Janeiro,Cadeira Gamer,Móveis,5,3187.8,15939.0,Boleto
+172,2024-04-24,Eduardo Santos,Salvador,Notebook,Informática,2,4111.34,8222.68,Boleto
+173,2023-02-15,Igor Ribeiro,Belo Horizonte,Mouse,Periféricos,3,391.84,1175.52,Cartão de Crédito
+174,2023-04-15,Bruno Costa,Salvador,Notebook,Informática,3,2424.17,7272.51,Boleto
+175,2024-01-23,Juliana Gomes,São Paulo,Teclado,Periféricos,5,4142.76,20713.8,Pix
+176,2024-06-16,Daniela Lima,Salvador,Monitor,Informática,3,875.52,2626.56,Pix
+177,2023-10-07,Ana Silva,Porto Alegre,Headset,Áudio,4,3812.6,15250.4,Cartão de Débito
+178,2024-09-16,Juliana Gomes,Curitiba,Mouse,Periféricos,1,4400.63,4400.63,Pix
+179,2023-07-22,Helena Martins,Rio de Janeiro,Teclado,Periféricos,2,4396.43,8792.86,Cartão de Crédito
+180,2024-04-09,Eduardo Santos,Belo Horizonte,Webcam,Periféricos,2,1767.55,3535.1,Cartão de Crédito
+181,2024-03-22,Bruno Costa,Salvador,Notebook,Informática,4,560.21,2240.84,Boleto
+182,2023-05-31,Fernanda Rocha,Belo Horizonte,Webcam,Periféricos,4,209.08,836.32,Boleto
+183,2023-02-20,Juliana Gomes,Porto Alegre,HD Externo,Armazenamento,1,897.28,897.28,Pix
+184,2024-11-24,Bruno Costa,Porto Alegre,Headset,Áudio,5,4966.5,24832.5,Cartão de Débito
+185,2024-11-27,Ana Silva,Belo Horizonte,Cadeira Gamer,Móveis,2,4678.06,9356.12,Cartão de Crédito
+186,2024-03-20,Eduardo Santos,Belo Horizonte,HD Externo,Armazenamento,3,1022.43,3067.29,Cartão de Débito
+187,2023-08-04,Juliana Gomes,Salvador,Notebook,Informática,2,1633.99,3267.98,Boleto
+188,2024-02-12,Gabriel Alves,Curitiba,Teclado,Periféricos,2,1400.66,2801.32,Pix
+189,2024-04-07,Helena Martins,Curitiba,Teclado,Periféricos,4,3938.25,15753.0,Cartão de Crédito
+190,2024-03-03,Bruno Costa,São Paulo,Cadeira Gamer,Móveis,2,1437.28,2874.56,Boleto
+191,2023-01-07,Helena Martins,São Paulo,Cadeira Gamer,Móveis,1,3072.72,3072.72,Pix
+192,2023-01-13,Fernanda Rocha,Salvador,Monitor,Informática,5,4962.53,24812.65,Pix
+193,2024-02-06,Eduardo Santos,São Paulo,Monitor,Informática,2,2769.75,5539.5,Cartão de Débito
+194,2024-07-02,Carlos Souza,São Paulo,Headset,Áudio,2,1994.34,3988.68,Boleto
+195,2023-06-06,Helena Martins,Rio de Janeiro,Notebook,Informática,3,3272.66,9817.98,Boleto
+196,2024-06-09,Helena Martins,Curitiba,Headset,Áudio,2,4209.06,8418.12,Pix
+197,2023-02-15,Ana Silva,Rio de Janeiro,Teclado,Periféricos,4,4311.25,17245.0,Cartão de Débito
+198,2023-05-10,Bruno Costa,Belo Horizonte,Cadeira Gamer,Móveis,4,4899.14,19596.56,Pix
+199,2023-08-27,Carlos Souza,Belo Horizonte,Monitor,Informática,4,98.67,394.68,Pix
+200,2024-08-09,Bruno Costa,São Paulo,Notebook,Informática,2,1232.83,2465.66,Boleto
+201,2024-01-03,Gabriel Alves,Rio de Janeiro,Monitor,Informática,2,2513.32,5026.64,Cartão de Débito
+202,2024-07-29,Helena Martins,Belo Horizonte,Cadeira Gamer,Móveis,5,3838.2,19191.0,Boleto
+203,2023-01-29,Juliana Gomes,Belo Horizonte,HD Externo,Armazenamento,4,1665.79,6663.16,Boleto
+204,2023-07-07,Daniela Lima,Salvador,Notebook,Informática,5,1927.76,9638.8,Cartão de Crédito
+205,2023-08-17,Helena Martins,Curitiba,Teclado,Periféricos,2,1725.27,3450.54,Pix
+206,2023-08-11,Igor Ribeiro,Curitiba,Monitor,Informática,4,830.82,3323.28,Boleto
+207,2024-08-05,Bruno Costa,Belo Horizonte,HD Externo,Armazenamento,4,4781.37,19125.48,Cartão de Crédito
+208,2024-02-13,Juliana Gomes,Salvador,Teclado,Periféricos,5,2894.88,14474.4,Pix
+209,2023-05-10,Ana Silva,Curitiba,Webcam,Periféricos,5,669.04,3345.2,Cartão de Crédito
+210,2023-07-30,Daniela Lima,Rio de Janeiro,Cadeira Gamer,Móveis,4,1723.44,6893.76,Boleto
+211,2024-11-07,Helena Martins,Salvador,Headset,Áudio,1,2062.15,2062.15,Cartão de Débito
+212,2023-06-13,Igor Ribeiro,Porto Alegre,Headset,Áudio,1,630.32,630.32,Pix
+213,2023-05-30,Igor Ribeiro,São Paulo,Teclado,Periféricos,2,500.5,1001.0,Pix
+214,2024-11-01,Igor Ribeiro,Belo Horizonte,Mouse,Periféricos,3,4275.04,12825.12,Cartão de Débito
+215,2023-02-18,Carlos Souza,São Paulo,Monitor,Informática,3,1209.62,3628.86,Cartão de Crédito
+216,2023-03-29,Igor Ribeiro,Porto Alegre,Notebook,Informática,4,3811.78,15247.12,Cartão de Débito
+217,2024-01-23,Eduardo Santos,Rio de Janeiro,Monitor,Informática,3,4311.64,12934.92,Boleto
+218,2023-10-02,Carlos Souza,Curitiba,Cadeira Gamer,Móveis,3,2944.42,8833.26,Cartão de Débito
+219,2024-11-16,Daniela Lima,Porto Alegre,Webcam,Periféricos,1,3795.51,3795.51,Cartão de Débito
+220,2024-01-13,Daniela Lima,Salvador,HD Externo,Armazenamento,4,860.08,3440.32,Boleto
+221,2024-01-25,Daniela Lima,Salvador,Mouse,Periféricos,1,1474.49,1474.49,Cartão de Débito
+222,2023-02-08,Gabriel Alves,Belo Horizonte,Mouse,Periféricos,4,2052.17,8208.68,Boleto
+223,2024-08-19,Daniela Lima,Porto Alegre,Headset,Áudio,1,3747.4,3747.4,Boleto
+224,2024-04-10,Carlos Souza,Belo Horizonte,Notebook,Informática,2,774.13,1548.26,Cartão de Débito
+225,2024-01-04,Helena Martins,Rio de Janeiro,Headset,Áudio,2,2831.8,5663.6,Cartão de Débito
+226,2024-05-12,Helena Martins,São Paulo,Headset,Áudio,3,4727.62,14182.86,Cartão de Débito
+227,2024-09-04,Eduardo Santos,Rio de Janeiro,Monitor,Informática,2,1107.0,2214.0,Pix
+228,2023-08-25,Juliana Gomes,Belo Horizonte,Cadeira Gamer,Móveis,4,3857.83,15431.32,Cartão de Crédito
+229,2023-02-05,Ana Silva,Belo Horizonte,Teclado,Periféricos,3,2824.62,8473.86,Pix
+230,2024-04-04,Juliana Gomes,Salvador,HD Externo,Armazenamento,4,3034.72,12138.88,Pix
+231,2023-04-16,Igor Ribeiro,Porto Alegre,HD Externo,Armazenamento,4,4137.27,16549.08,Boleto
+232,2023-07-23,Juliana Gomes,São Paulo,Mouse,Periféricos,4,1841.99,7367.96,Boleto
+233,2023-06-19,Juliana Gomes,Rio de Janeiro,Monitor,Informática,3,4249.74,12749.22,Pix
+234,2023-02-17,Eduardo Santos,Salvador,Teclado,Periféricos,2,1552.52,3105.04,Boleto
+235,2024-10-14,Igor Ribeiro,Belo Horizonte,Teclado,Periféricos,5,981.42,4907.1,Boleto
+236,2023-05-12,Daniela Lima,São Paulo,Cadeira Gamer,Móveis,3,651.98,1955.94,Boleto
+237,2024-11-27,Bruno Costa,Salvador,Notebook,Informática,5,3024.79,15123.95,Cartão de Débito
+238,2023-11-27,Carlos Souza,Curitiba,Headset,Áudio,5,1253.55,6267.75,Cartão de Débito
+239,2023-11-26,Daniela Lima,Curitiba,Mouse,Periféricos,4,435.06,1740.24,Cartão de Débito
+240,2023-06-20,Ana Silva,Porto Alegre,Headset,Áudio,2,2939.55,5879.1,Cartão de Crédito
+241,2023-06-06,Gabriel Alves,São Paulo,HD Externo,Armazenamento,4,4062.05,16248.2,Cartão de Débito
+242,2024-11-07,Juliana Gomes,Porto Alegre,Teclado,Periféricos,5,1047.12,5235.6,Cartão de Crédito
+243,2023-08-26,Igor Ribeiro,Rio de Janeiro,Teclado,Periféricos,4,1448.01,5792.04,Cartão de Crédito
+244,2023-03-22,Igor Ribeiro,Curitiba,Webcam,Periféricos,3,2823.56,8470.68,Pix
+245,2023-03-13,Bruno Costa,Salvador,Notebook,Informática,1,1734.63,1734.63,Cartão de Crédito
+246,2024-07-09,Juliana Gomes,Curitiba,Notebook,Informática,4,2104.96,8419.84,Pix
+247,2023-12-07,Fernanda Rocha,Rio de Janeiro,Teclado,Periféricos,5,3969.18,19845.9,Pix
+248,2024-12-21,Carlos Souza,Salvador,Monitor,Informática,1,1693.49,1693.49,Boleto
+249,2024-07-02,Gabriel Alves,São Paulo,Teclado,Periféricos,4,2009.81,8039.24,Boleto
+250,2023-11-18,Gabriel Alves,Porto Alegre,Mouse,Periféricos,4,853.62,3414.48,Cartão de Crédito
+251,2023-01-31,Bruno Costa,Belo Horizonte,Mouse,Periféricos,1,659.62,659.62,Cartão de Débito
+252,2023-02-12,Fernanda Rocha,Salvador,Cadeira Gamer,Móveis,3,318.35,955.05,Cartão de Crédito
+253,2024-12-09,Fernanda Rocha,Rio de Janeiro,Webcam,Periféricos,4,3891.28,15565.12,Cartão de Crédito
+254,2023-01-16,Fernanda Rocha,Rio de Janeiro,Cadeira Gamer,Móveis,2,4757.58,9515.16,Cartão de Débito
+255,2023-05-21,Eduardo Santos,Salvador,Monitor,Informática,4,4656.7,18626.8,Boleto
+256,2023-04-17,Helena Martins,Salvador,Headset,Áudio,4,1676.26,6705.04,Boleto
+257,2023-04-06,Igor Ribeiro,Belo Horizonte,Monitor,Informática,1,1677.98,1677.98,Boleto
+258,2024-05-18,Bruno Costa,São Paulo,Webcam,Periféricos,2,4447.92,8895.84,Cartão de Crédito
+259,2024-02-06,Carlos Souza,Belo Horizonte,Webcam,Periféricos,4,4349.39,17397.56,Boleto
+260,2023-07-23,Igor Ribeiro,São Paulo,Headset,Áudio,1,378.68,378.68,Boleto
+261,2024-06-14,Fernanda Rocha,Rio de Janeiro,Cadeira Gamer,Móveis,4,3199.2,12796.8,Cartão de Débito
+262,2023-11-15,Daniela Lima,Belo Horizonte,Webcam,Periféricos,2,2284.44,4568.88,Boleto
+263,2024-08-25,Igor Ribeiro,Salvador,Headset,Áudio,5,4276.78,21383.9,Pix
+264,2024-04-28,Ana Silva,Salvador,Monitor,Informática,3,4195.33,12585.99,Pix
+265,2023-03-28,Igor Ribeiro,São Paulo,Monitor,Informática,2,1583.87,3167.74,Pix
+266,2024-10-23,Eduardo Santos,Curitiba,Monitor,Informática,2,3300.08,6600.16,Cartão de Crédito
+267,2023-07-25,Carlos Souza,Belo Horizonte,Notebook,Informática,5,3601.81,18009.05,Cartão de Débito
+268,2023-07-16,Helena Martins,Curitiba,Monitor,Informática,5,2406.43,12032.15,Pix
+269,2023-03-14,Carlos Souza,Salvador,Mouse,Periféricos,3,2792.49,8377.47,Cartão de Débito
+270,2024-07-24,Eduardo Santos,Rio de Janeiro,HD Externo,Armazenamento,4,2543.94,10175.76,Boleto
+271,2023-12-29,Helena Martins,Porto Alegre,HD Externo,Armazenamento,1,2510.21,2510.21,Cartão de Crédito
+272,2023-04-08,Ana Silva,Curitiba,Cadeira Gamer,Móveis,2,3103.52,6207.04,Boleto
+273,2023-07-20,Fernanda Rocha,Salvador,Cadeira Gamer,Móveis,3,2784.81,8354.43,Boleto
+274,2023-11-12,Ana Silva,Belo Horizonte,Cadeira Gamer,Móveis,3,2161.5,6484.5,Pix
+275,2023-01-29,Eduardo Santos,Porto Alegre,Notebook,Informática,4,3466.74,13866.96,Boleto
+276,2023-06-09,Ana Silva,Salvador,Mouse,Periféricos,4,1772.07,7088.28,Cartão de Débito
+277,2024-03-25,Helena Martins,Belo Horizonte,Webcam,Periféricos,4,1037.87,4151.48,Boleto
+278,2024-03-28,Carlos Souza,Porto Alegre,Mouse,Periféricos,5,4329.17,21645.85,Boleto
+279,2023-10-16,Ana Silva,Porto Alegre,Notebook,Informática,1,1809.3,1809.3,Pix
+280,2023-04-26,Juliana Gomes,Salvador,Notebook,Informática,3,1273.4,3820.2,Boleto
+281,2024-12-28,Helena Martins,Salvador,Headset,Áudio,2,888.14,1776.28,Cartão de Crédito
+282,2023-03-06,Gabriel Alves,Porto Alegre,Teclado,Periféricos,1,394.48,394.48,Pix
+283,2023-12-24,Fernanda Rocha,Salvador,Notebook,Informática,5,529.46,2647.3,Cartão de Débito
+284,2024-07-29,Igor Ribeiro,Porto Alegre,Notebook,Informática,2,2958.42,5916.84,Pix
+285,2023-07-31,Fernanda Rocha,Porto Alegre,Teclado,Periféricos,4,2671.37,10685.48,Pix
+286,2024-01-25,Ana Silva,Rio de Janeiro,Mouse,Periféricos,4,863.18,3452.72,Boleto
+287,2024-11-06,Helena Martins,Porto Alegre,Teclado,Periféricos,2,3871.5,7743.0,Cartão de Débito
+288,2023-09-09,Igor Ribeiro,Belo Horizonte,Monitor,Informática,3,2592.3,7776.9,Cartão de Débito
+289,2024-09-09,Bruno Costa,Belo Horizonte,HD Externo,Armazenamento,2,3109.27,6218.54,Pix
+290,2024-04-24,Bruno Costa,Rio de Janeiro,Webcam,Periféricos,1,2935.13,2935.13,Cartão de Débito
+291,2024-08-05,Helena Martins,Porto Alegre,HD Externo,Armazenamento,2,842.55,1685.1,Cartão de Débito
+292,2024-04-25,Carlos Souza,Curitiba,Teclado,Periféricos,2,1647.25,3294.5,Pix
+293,2023-02-04,Helena Martins,Porto Alegre,Notebook,Informática,2,4182.8,8365.6,Pix
+294,2024-07-25,Juliana Gomes,São Paulo,Teclado,Periféricos,4,1779.66,7118.64,Cartão de Crédito
+295,2024-05-27,Daniela Lima,Rio de Janeiro,Teclado,Periféricos,3,80.71,242.13,Pix
+296,2024-01-20,Juliana Gomes,São Paulo,Cadeira Gamer,Móveis,2,212.92,425.84,Cartão de Débito
+297,2024-05-10,Igor Ribeiro,Belo Horizonte,Teclado,Periféricos,5,995.98,4979.9,Pix
+298,2024-06-29,Eduardo Santos,São Paulo,Monitor,Informática,5,914.97,4574.85,Boleto
+299,2023-12-31,Helena Martins,Rio de Janeiro,Teclado,Periféricos,3,4480.72,13442.16,Cartão de Crédito
+300,2024-06-29,Gabriel Alves,Rio de Janeiro,Monitor,Informática,1,3193.12,3193.12,Pix
+301,2024-09-24,Carlos Souza,Porto Alegre,Headset,Áudio,5,3652.44,18262.2,Cartão de Débito
+302,2023-06-08,Fernanda Rocha,Salvador,Notebook,Informática,3,4550.77,13652.31,Cartão de Débito
+303,2024-01-07,Igor Ribeiro,Rio de Janeiro,Cadeira Gamer,Móveis,2,3250.87,6501.74,Pix
+304,2024-01-06,Gabriel Alves,Salvador,Mouse,Periféricos,2,665.2,1330.4,Pix
+305,2024-01-16,Eduardo Santos,Curitiba,Teclado,Periféricos,1,235.2,235.2,Pix
+306,2024-04-10,Ana Silva,Salvador,HD Externo,Armazenamento,2,190.21,380.42,Cartão de Crédito
+307,2023-11-19,Daniela Lima,Salvador,Mouse,Periféricos,2,375.51,751.02,Pix
+308,2024-05-30,Carlos Souza,Rio de Janeiro,Notebook,Informática,3,1874.29,5622.87,Boleto
+309,2023-10-12,Igor Ribeiro,São Paulo,Teclado,Periféricos,5,1307.89,6539.45,Pix
+310,2024-09-17,Bruno Costa,Porto Alegre,Headset,Áudio,1,278.14,278.14,Cartão de Crédito
+311,2024-04-11,Eduardo Santos,Salvador,Notebook,Informática,4,1361.07,5444.28,Pix
+312,2023-06-22,Daniela Lima,Salvador,Headset,Áudio,3,3438.21,10314.63,Cartão de Débito
+313,2023-02-18,Helena Martins,Belo Horizonte,Webcam,Periféricos,3,2824.29,8472.87,Cartão de Crédito
+314,2024-04-03,Carlos Souza,Porto Alegre,HD Externo,Armazenamento,2,1066.33,2132.66,Boleto
+315,2024-12-01,Fernanda Rocha,Rio de Janeiro,HD Externo,Armazenamento,2,1080.24,2160.48,Cartão de Débito
+316,2024-06-23,Gabriel Alves,Rio de Janeiro,Teclado,Periféricos,4,4378.62,17514.48,Boleto
+317,2023-07-07,Juliana Gomes,Rio de Janeiro,HD Externo,Armazenamento,2,210.58,421.16,Pix
+318,2023-07-19,Eduardo Santos,Salvador,Cadeira Gamer,Móveis,5,1738.8,8694.0,Cartão de Crédito
+319,2024-06-19,Bruno Costa,Rio de Janeiro,HD Externo,Armazenamento,3,2091.32,6273.96,Pix
+320,2024-11-12,Fernanda Rocha,São Paulo,Webcam,Periféricos,4,948.84,3795.36,Cartão de Débito
+321,2024-06-11,Igor Ribeiro,Porto Alegre,Notebook,Informática,1,1470.87,1470.87,Cartão de Crédito
+322,2023-02-04,Fernanda Rocha,Curitiba,Headset,Áudio,1,4064.09,4064.09,Cartão de Crédito
+323,2024-06-23,Gabriel Alves,Curitiba,HD Externo,Armazenamento,4,2729.33,10917.32,Boleto
+324,2024-06-13,Carlos Souza,Curitiba,Teclado,Periféricos,2,675.44,1350.88,Pix
+325,2023-02-11,Eduardo Santos,São Paulo,Webcam,Periféricos,5,1248.33,6241.65,Cartão de Crédito
+326,2024-01-12,Juliana Gomes,Salvador,Mouse,Periféricos,4,4249.49,16997.96,Boleto
+327,2024-01-28,Bruno Costa,Salvador,Teclado,Periféricos,5,2234.94,11174.7,Pix
+328,2024-03-15,Carlos Souza,Belo Horizonte,Cadeira Gamer,Móveis,5,2853.8,14269.0,Boleto
+329,2023-04-20,Gabriel Alves,Belo Horizonte,Notebook,Informática,5,1309.41,6547.05,Cartão de Crédito
+330,2024-01-01,Eduardo Santos,Porto Alegre,HD Externo,Armazenamento,3,4091.82,12275.46,Pix
+331,2023-01-10,Fernanda Rocha,Curitiba,Teclado,Periféricos,1,2873.14,2873.14,Cartão de Crédito
+332,2024-06-09,Helena Martins,Belo Horizonte,Webcam,Periféricos,3,251.7,755.1,Cartão de Crédito
+333,2023-10-24,Daniela Lima,Curitiba,HD Externo,Armazenamento,1,1079.35,1079.35,Boleto
+334,2023-11-12,Ana Silva,Rio de Janeiro,Webcam,Periféricos,2,3945.53,7891.06,Pix
+335,2024-04-26,Helena Martins,Rio de Janeiro,HD Externo,Armazenamento,4,2754.92,11019.68,Pix
+336,2023-08-20,Eduardo Santos,Porto Alegre,Mouse,Periféricos,5,3865.52,19327.6,Boleto
+337,2023-05-08,Gabriel Alves,Rio de Janeiro,Webcam,Periféricos,2,2806.96,5613.92,Boleto
+338,2024-12-10,Igor Ribeiro,Curitiba,Webcam,Periféricos,3,1883.79,5651.37,Cartão de Crédito
+339,2023-09-26,Juliana Gomes,Salvador,Monitor,Informática,2,1757.35,3514.7,Cartão de Crédito
+340,2024-01-08,Eduardo Santos,Curitiba,Teclado,Periféricos,2,1589.52,3179.04,Boleto
+341,2024-05-15,Ana Silva,Rio de Janeiro,HD Externo,Armazenamento,4,133.84,535.36,Pix
+342,2023-05-08,Helena Martins,Salvador,Headset,Áudio,3,1845.25,5535.75,Pix
+343,2024-06-21,Bruno Costa,Porto Alegre,Teclado,Periféricos,3,1120.02,3360.06,Cartão de Débito
+344,2024-06-22,Juliana Gomes,Belo Horizonte,Cadeira Gamer,Móveis,2,1965.73,3931.46,Boleto
+345,2023-04-29,Carlos Souza,Curitiba,Webcam,Periféricos,2,2522.9,5045.8,Cartão de Crédito
+346,2023-07-13,Gabriel Alves,Porto Alegre,Mouse,Periféricos,5,4166.13,20830.65,Cartão de Crédito
+347,2024-09-14,Fernanda Rocha,Salvador,Webcam,Periféricos,3,2491.92,7475.76,Cartão de Débito
+348,2023-02-15,Ana Silva,Salvador,Monitor,Informática,2,2567.05,5134.1,Cartão de Crédito
+349,2023-09-04,Daniela Lima,Salvador,Cadeira Gamer,Móveis,2,1585.27,3170.54,Cartão de Crédito
+350,2023-12-15,Fernanda Rocha,Curitiba,Webcam,Periféricos,3,1836.63,5509.89,Boleto
+351,2024-04-07,Juliana Gomes,Porto Alegre,Monitor,Informática,1,3167.56,3167.56,Cartão de Débito
+352,2023-11-12,Juliana Gomes,Rio de Janeiro,Teclado,Periféricos,2,1278.92,2557.84,Cartão de Crédito
+353,2023-09-05,Igor Ribeiro,São Paulo,Mouse,Periféricos,1,4400.97,4400.97,Pix
+354,2024-10-24,Bruno Costa,Rio de Janeiro,Notebook,Informática,4,3811.75,15247.0,Cartão de Crédito
+355,2023-12-16,Eduardo Santos,Rio de Janeiro,Cadeira Gamer,Móveis,1,4177.1,4177.1,Pix
+356,2024-10-04,Juliana Gomes,Belo Horizonte,Monitor,Informática,5,4812.96,24064.8,Pix
+357,2024-04-14,Daniela Lima,Curitiba,Teclado,Periféricos,2,3264.6,6529.2,Cartão de Débito
+358,2024-10-12,Igor Ribeiro,São Paulo,Notebook,Informática,5,4253.19,21265.95,Pix
+359,2024-12-06,Helena Martins,Rio de Janeiro,Monitor,Informática,5,3945.18,19725.9,Pix
+360,2023-06-17,Ana Silva,Belo Horizonte,Monitor,Informática,1,949.8,949.8,Cartão de Crédito
+361,2024-01-07,Juliana Gomes,São Paulo,Headset,Áudio,5,3410.06,17050.3,Cartão de Crédito
+362,2023-07-31,Gabriel Alves,Salvador,Notebook,Informática,3,1550.0,4650.0,Pix
+363,2024-04-05,Helena Martins,Salvador,Teclado,Periféricos,5,1484.23,7421.15,Pix
+364,2023-11-17,Helena Martins,Curitiba,Webcam,Periféricos,5,1444.72,7223.6,Cartão de Crédito
+365,2023-09-08,Carlos Souza,Curitiba,Monitor,Informática,1,1657.53,1657.53,Cartão de Débito
+366,2024-11-07,Daniela Lima,Salvador,HD Externo,Armazenamento,4,4027.13,16108.52,Cartão de Crédito
+367,2023-09-04,Fernanda Rocha,Rio de Janeiro,Cadeira Gamer,Móveis,1,1814.5,1814.5,Boleto
+368,2023-10-11,Eduardo Santos,São Paulo,HD Externo,Armazenamento,3,3277.9,9833.7,Pix
+369,2024-01-24,Bruno Costa,Rio de Janeiro,Cadeira Gamer,Móveis,3,3165.09,9495.27,Cartão de Débito
+370,2023-03-03,Bruno Costa,São Paulo,Mouse,Periféricos,2,1786.95,3573.9,Pix
+371,2023-09-24,Fernanda Rocha,Salvador,Webcam,Periféricos,3,4455.67,13367.01,Cartão de Débito
+372,2024-05-15,Juliana Gomes,Curitiba,Headset,Áudio,3,3981.07,11943.21,Cartão de Crédito
+373,2024-10-23,Ana Silva,Belo Horizonte,HD Externo,Armazenamento,2,4095.99,8191.98,Boleto
+374,2023-11-15,Daniela Lima,Porto Alegre,Headset,Áudio,1,1918.46,1918.46,Cartão de Débito
+375,2024-12-04,Gabriel Alves,Belo Horizonte,Mouse,Periféricos,3,1755.08,5265.24,Cartão de Débito
+376,2024-12-03,Fernanda Rocha,Curitiba,Headset,Áudio,3,2807.42,8422.26,Cartão de Débito
+377,2024-02-13,Gabriel Alves,Rio de Janeiro,Notebook,Informática,4,4112.33,16449.32,Cartão de Débito
+378,2023-06-06,Helena Martins,Curitiba,HD Externo,Armazenamento,3,703.79,2111.37,Cartão de Crédito
+379,2023-06-27,Carlos Souza,Porto Alegre,Webcam,Periféricos,3,803.15,2409.45,Cartão de Débito
+380,2023-08-26,Helena Martins,São Paulo,Headset,Áudio,2,57.73,115.46,Pix
+381,2023-06-30,Bruno Costa,Rio de Janeiro,Cadeira Gamer,Móveis,3,4590.95,13772.85,Pix
+382,2024-06-21,Igor Ribeiro,Belo Horizonte,Teclado,Periféricos,5,2297.79,11488.95,Boleto
+383,2023-02-16,Bruno Costa,Rio de Janeiro,Headset,Áudio,4,1089.41,4357.64,Cartão de Crédito
+384,2024-11-11,Daniela Lima,Belo Horizonte,Headset,Áudio,1,4412.8,4412.8,Cartão de Débito
+385,2023-01-24,Helena Martins,Curitiba,Headset,Áudio,2,4432.12,8864.24,Pix
+386,2024-01-12,Gabriel Alves,Porto Alegre,Teclado,Periféricos,3,2124.19,6372.57,Cartão de Crédito
+387,2024-06-17,Eduardo Santos,Curitiba,Cadeira Gamer,Móveis,1,4226.05,4226.05,Cartão de Crédito
+388,2024-03-08,Juliana Gomes,Porto Alegre,Monitor,Informática,2,1942.11,3884.22,Cartão de Crédito
+389,2024-12-26,Juliana Gomes,Porto Alegre,Monitor,Informática,2,3734.71,7469.42,Cartão de Débito
+390,2023-09-13,Daniela Lima,Salvador,Teclado,Periféricos,2,4261.4,8522.8,Cartão de Débito
+391,2023-06-20,Gabriel Alves,Belo Horizonte,Mouse,Periféricos,4,2375.85,9503.4,Boleto
+392,2023-12-14,Daniela Lima,Rio de Janeiro,Monitor,Informática,3,4589.83,13769.49,Boleto
+393,2023-02-16,Carlos Souza,Porto Alegre,Mouse,Periféricos,5,4515.54,22577.7,Pix
+394,2024-08-08,Bruno Costa,Porto Alegre,Headset,Áudio,3,3624.69,10874.07,Cartão de Crédito
+395,2024-09-20,Ana Silva,Salvador,Cadeira Gamer,Móveis,5,2464.13,12320.65,Boleto
+396,2024-04-29,Daniela Lima,Salvador,Monitor,Informática,1,4336.83,4336.83,Pix
+397,2024-08-14,Ana Silva,Belo Horizonte,Headset,Áudio,1,1233.57,1233.57,Boleto
+398,2024-08-12,Daniela Lima,Rio de Janeiro,Headset,Áudio,3,3724.31,11172.93,Boleto
+399,2023-09-24,Daniela Lima,São Paulo,Mouse,Periféricos,4,1746.3,6985.2,Boleto
+400,2023-04-27,Carlos Souza,Salvador,Headset,Áudio,4,1692.07,6768.28,Boleto
+401,2024-01-16,Bruno Costa,Belo Horizonte,Notebook,Informática,5,2198.44,10992.2,Boleto
+402,2023-07-20,Helena Martins,Salvador,Headset,Áudio,2,4983.21,9966.42,Boleto
+403,2024-10-11,Juliana Gomes,Rio de Janeiro,Teclado,Periféricos,2,1231.26,2462.52,Cartão de Débito
+404,2023-01-10,Carlos Souza,Curitiba,Notebook,Informática,5,4123.89,20619.45,Boleto
+405,2023-01-13,Juliana Gomes,Salvador,Cadeira Gamer,Móveis,4,4315.21,17260.84,Cartão de Crédito
+406,2024-05-21,Igor Ribeiro,Porto Alegre,Headset,Áudio,5,541.3,2706.5,Cartão de Crédito
+407,2023-08-31,Carlos Souza,Curitiba,Mouse,Periféricos,4,1793.77,7175.08,Pix
+408,2024-06-27,Ana Silva,Belo Horizonte,Monitor,Informática,4,235.45,941.8,Pix
+409,2024-03-31,Juliana Gomes,Salvador,HD Externo,Armazenamento,4,3039.43,12157.72,Cartão de Débito
+410,2024-01-15,Fernanda Rocha,Rio de Janeiro,Teclado,Periféricos,1,3010.59,3010.59,Cartão de Crédito
+411,2024-06-15,Juliana Gomes,São Paulo,Teclado,Periféricos,4,3153.73,12614.92,Boleto
+412,2024-05-04,Eduardo Santos,Rio de Janeiro,Webcam,Periféricos,2,299.06,598.12,Cartão de Débito
+413,2024-02-12,Juliana Gomes,Porto Alegre,Cadeira Gamer,Móveis,2,3386.45,6772.9,Cartão de Débito
+414,2024-07-30,Daniela Lima,São Paulo,Notebook,Informática,2,2046.49,4092.98,Cartão de Crédito
+415,2024-07-18,Daniela Lima,Curitiba,HD Externo,Armazenamento,3,1351.03,4053.09,Pix
+416,2023-01-14,Helena Martins,Rio de Janeiro,Webcam,Periféricos,3,4939.7,14819.1,Cartão de Crédito
+417,2023-01-24,Fernanda Rocha,Porto Alegre,Headset,Áudio,5,1678.16,8390.8,Cartão de Crédito
+418,2024-09-01,Igor Ribeiro,Porto Alegre,Teclado,Periféricos,5,743.6,3718.0,Pix
+419,2023-12-19,Gabriel Alves,Curitiba,Webcam,Periféricos,5,3963.96,19819.8,Cartão de Crédito
+420,2023-02-06,Igor Ribeiro,São Paulo,Teclado,Periféricos,5,2384.31,11921.55,Boleto
+421,2023-03-25,Eduardo Santos,Rio de Janeiro,Notebook,Informática,2,2177.21,4354.42,Boleto
+422,2024-06-01,Gabriel Alves,São Paulo,HD Externo,Armazenamento,1,4236.08,4236.08,Boleto
+423,2024-05-31,Ana Silva,Salvador,Cadeira Gamer,Móveis,5,576.21,2881.05,Pix
+424,2023-08-03,Carlos Souza,Rio de Janeiro,Cadeira Gamer,Móveis,2,3584.27,7168.54,Boleto
+425,2023-01-10,Bruno Costa,Rio de Janeiro,Teclado,Periféricos,1,274.11,274.11,Pix
+426,2024-12-06,Daniela Lima,Porto Alegre,HD Externo,Armazenamento,2,3626.71,7253.42,Boleto
+427,2024-12-19,Helena Martins,Belo Horizonte,Notebook,Informática,4,4563.91,18255.64,Cartão de Débito
+428,2023-06-13,Eduardo Santos,Belo Horizonte,Monitor,Informática,1,4690.09,4690.09,Pix
+429,2023-03-27,Helena Martins,Belo Horizonte,Cadeira Gamer,Móveis,4,2849.48,11397.92,Cartão de Débito
+430,2023-07-10,Eduardo Santos,Salvador,Webcam,Periféricos,2,2634.35,5268.7,Cartão de Débito
+431,2023-03-26,Gabriel Alves,Salvador,Cadeira Gamer,Móveis,2,4699.84,9399.68,Cartão de Débito
+432,2023-06-15,Juliana Gomes,Salvador,Teclado,Periféricos,1,3609.69,3609.69,Pix
+433,2023-04-16,Fernanda Rocha,Curitiba,Notebook,Informática,3,2483.37,7450.11,Boleto
+434,2024-02-15,Ana Silva,Belo Horizonte,Teclado,Periféricos,5,3417.43,17087.15,Pix
+435,2023-11-16,Carlos Souza,São Paulo,Cadeira Gamer,Móveis,5,4909.5,24547.5,Cartão de Débito
+436,2024-11-06,Daniela Lima,Salvador,Cadeira Gamer,Móveis,2,1193.6,2387.2,Cartão de Crédito
+437,2023-03-11,Eduardo Santos,Rio de Janeiro,Cadeira Gamer,Móveis,2,95.93,191.86,Pix
+438,2023-06-20,Daniela Lima,São Paulo,Notebook,Informática,5,729.02,3645.1,Cartão de Débito
+439,2024-07-01,Ana Silva,Rio de Janeiro,Monitor,Informática,5,1416.47,7082.35,Cartão de Crédito
+440,2023-07-23,Carlos Souza,Rio de Janeiro,Notebook,Informática,4,824.06,3296.24,Cartão de Débito
+441,2024-08-24,Bruno Costa,Salvador,Teclado,Periféricos,2,2732.67,5465.34,Cartão de Crédito
+442,2024-08-29,Juliana Gomes,Belo Horizonte,Notebook,Informática,5,1680.1,8400.5,Boleto
+443,2024-01-11,Carlos Souza,Curitiba,Webcam,Periféricos,5,1164.19,5820.95,Boleto
+444,2024-05-30,Igor Ribeiro,Salvador,Teclado,Periféricos,3,4745.21,14235.63,Pix
+445,2024-05-14,Gabriel Alves,Salvador,Notebook,Informática,3,326.33,978.99,Cartão de Débito
+446,2024-02-11,Carlos Souza,Salvador,Notebook,Informática,2,184.48,368.96,Cartão de Crédito
+447,2023-07-18,Eduardo Santos,Curitiba,Mouse,Periféricos,3,3492.79,10478.37,Cartão de Crédito
+448,2023-03-22,Igor Ribeiro,Porto Alegre,Cadeira Gamer,Móveis,2,4753.54,9507.08,Cartão de Crédito
+449,2023-07-27,Daniela Lima,Salvador,HD Externo,Armazenamento,5,1994.29,9971.45,Boleto
+450,2023-08-11,Bruno Costa,São Paulo,Teclado,Periféricos,1,2985.64,2985.64,Cartão de Débito
+451,2023-08-02,Carlos Souza,Salvador,Teclado,Periféricos,4,1582.63,6330.52,Boleto
+452,2023-04-04,Helena Martins,Salvador,Notebook,Informática,2,787.45,1574.9,Pix
+453,2023-06-09,Gabriel Alves,Porto Alegre,Webcam,Periféricos,1,3330.11,3330.11,Boleto
+454,2023-05-02,Carlos Souza,São Paulo,Monitor,Informática,1,3207.04,3207.04,Cartão de Débito
+455,2023-12-31,Ana Silva,Salvador,Notebook,Informática,1,4947.96,4947.96,Cartão de Débito
+456,2024-11-08,Daniela Lima,Salvador,Mouse,Periféricos,1,4125.42,4125.42,Boleto
+457,2023-03-04,Igor Ribeiro,Porto Alegre,Mouse,Periféricos,1,4697.71,4697.71,Cartão de Débito
+458,2023-12-01,Daniela Lima,São Paulo,Webcam,Periféricos,2,3293.05,6586.1,Pix
+459,2023-10-20,Ana Silva,Belo Horizonte,Monitor,Informática,1,2406.51,2406.51,Cartão de Crédito
+460,2024-09-18,Bruno Costa,Curitiba,Teclado,Periféricos,4,3206.52,12826.08,Pix
+461,2023-08-06,Helena Martins,Salvador,Monitor,Informática,3,1526.4,4579.2,Pix
+462,2024-07-24,Eduardo Santos,Porto Alegre,Monitor,Informática,5,2768.74,13843.7,Pix
+463,2024-11-08,Juliana Gomes,Belo Horizonte,Teclado,Periféricos,2,2705.99,5411.98,Cartão de Débito
+464,2023-12-05,Gabriel Alves,Belo Horizonte,Monitor,Informática,4,2664.15,10656.6,Boleto
+465,2023-12-10,Bruno Costa,São Paulo,Webcam,Periféricos,2,891.19,1782.38,Cartão de Crédito
+466,2023-03-21,Fernanda Rocha,Rio de Janeiro,Webcam,Periféricos,5,734.06,3670.3,Cartão de Débito
+467,2023-05-22,Daniela Lima,Belo Horizonte,Notebook,Informática,2,4317.83,8635.66,Cartão de Débito
+468,2023-09-22,Carlos Souza,Porto Alegre,Teclado,Periféricos,1,575.16,575.16,Cartão de Débito
+469,2024-07-01,Fernanda Rocha,Belo Horizonte,Monitor,Informática,2,172.22,344.44,Boleto
+470,2023-10-25,Eduardo Santos,Curitiba,Monitor,Informática,4,1128.67,4514.68,Boleto
+471,2024-04-19,Ana Silva,Rio de Janeiro,Notebook,Informática,4,2207.65,8830.6,Pix
+472,2023-03-19,Ana Silva,São Paulo,HD Externo,Armazenamento,1,3885.53,3885.53,Pix
+473,2023-04-05,Eduardo Santos,Curitiba,HD Externo,Armazenamento,5,2068.78,10343.9,Boleto
+474,2023-09-29,Bruno Costa,Curitiba,Mouse,Periféricos,5,3370.33,16851.65,Cartão de Débito
+475,2024-08-24,Daniela Lima,Belo Horizonte,HD Externo,Armazenamento,3,1962.49,5887.47,Pix
+476,2023-07-15,Carlos Souza,Belo Horizonte,Cadeira Gamer,Móveis,2,1025.29,2050.58,Pix
+477,2024-02-24,Fernanda Rocha,São Paulo,Notebook,Informática,5,3832.11,19160.55,Cartão de Débito
+478,2023-08-20,Juliana Gomes,Belo Horizonte,Mouse,Periféricos,3,3370.95,10112.85,Cartão de Débito
+479,2024-02-14,Igor Ribeiro,Belo Horizonte,Webcam,Periféricos,4,2686.94,10747.76,Boleto
+480,2023-03-22,Ana Silva,Rio de Janeiro,Mouse,Periféricos,5,3361.16,16805.8,Cartão de Débito
+481,2024-03-17,Helena Martins,Rio de Janeiro,HD Externo,Armazenamento,3,4423.55,13270.65,Cartão de Débito
+482,2023-02-19,Helena Martins,Belo Horizonte,Cadeira Gamer,Móveis,2,4449.15,8898.3,Pix
+483,2023-08-13,Fernanda Rocha,Curitiba,Notebook,Informática,2,3449.82,6899.64,Boleto
+484,2023-08-22,Ana Silva,Rio de Janeiro,Cadeira Gamer,Móveis,3,2110.04,6330.12,Cartão de Crédito
+485,2023-02-08,Gabriel Alves,Curitiba,Notebook,Informática,5,3519.25,17596.25,Pix
+486,2023-08-30,Carlos Souza,Belo Horizonte,Webcam,Periféricos,2,4298.33,8596.66,Cartão de Débito
+487,2023-12-10,Gabriel Alves,Belo Horizonte,Notebook,Informática,4,3679.81,14719.24,Cartão de Crédito
+488,2024-05-27,Juliana Gomes,Rio de Janeiro,HD Externo,Armazenamento,2,2173.18,4346.36,Pix
+489,2024-03-31,Ana Silva,São Paulo,Headset,Áudio,5,4118.82,20594.1,Cartão de Crédito
+490,2023-11-08,Eduardo Santos,São Paulo,Webcam,Periféricos,4,3639.91,14559.64,Pix
+491,2024-06-05,Eduardo Santos,São Paulo,Monitor,Informática,2,499.47,998.94,Pix
+492,2023-06-25,Juliana Gomes,Rio de Janeiro,Cadeira Gamer,Móveis,2,3362.34,6724.68,Cartão de Débito
+493,2023-08-20,Juliana Gomes,Salvador,Notebook,Informática,1,3689.91,3689.91,Cartão de Crédito
+494,2024-09-29,Ana Silva,Belo Horizonte,Webcam,Periféricos,4,2827.81,11311.24,Boleto
+495,2023-08-14,Bruno Costa,Curitiba,Monitor,Informática,3,1141.42,3424.26,Pix
+496,2023-12-26,Helena Martins,Salvador,Cadeira Gamer,Móveis,4,2379.14,9516.56,Cartão de Crédito
+497,2024-05-22,Fernanda Rocha,Belo Horizonte,Webcam,Periféricos,3,3694.23,11082.69,Pix
+498,2023-06-28,Carlos Souza,Belo Horizonte,Monitor,Informática,3,827.35,2482.05,Cartão de Crédito
+499,2023-08-02,Helena Martins,São Paulo,Monitor,Informática,1,1880.03,1880.03,Boleto
+500,2024-10-26,Juliana Gomes,Porto Alegre,Webcam,Periféricos,5,4753.46,23767.3,Boleto
